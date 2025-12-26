@@ -1,3 +1,9 @@
 hello github
+HEAD
 master branch edit
 master branch edit
+
+this is a feature branch edit
+master branch editt
+feature branch confliting edit
+ feature-branch
